@@ -14,7 +14,7 @@ query {
 ```
 
 # Feed
-**Note:** `name` argument is a ENUM
+
 ```
 query {
   feed(name: xkcd, limit: 10, offset: 0) {
@@ -27,3 +27,7 @@ query {
   }
 }
 ```
+
+**Note:** `name` argument is an ENUM with following options
+* xkcd
+* phdcomic
